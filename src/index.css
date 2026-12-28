@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  /* Paleta editorial minimalista (60% off-white, 30% superfícies neutras/grafite, 10% destaque discreto) */
+  --color-canvas: #F9F8F6;
+  --color-surface: #F1EFEA;
+  --color-surface-elevated: #FFFFFF;
+  --color-surface-deep: #E8E4DC;
+  --color-line: #E2DED6;
+  --color-line-strong: #CEC8BC;
+  --color-ink: #191918;
+  --color-ink-secondary: #3A3936;
+  --color-muted: #5F5D57;
+  --color-accent: #2C4039;
+  --color-accent-hover: #21312B;
+
+  /* Tipografia: serifada estratégica + sans-serif contemporânea */
+  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Curva de transição suave */
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  /* Garante espaçamento adequado abaixo do cabeçalho fixo ao navegar por âncoras */
+  section[id] {
+    scroll-margin-top: 5.5rem;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Transição discreta de entrada para modal */
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modalSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-modal-fade {
+  animation: modalFadeIn 220ms var(--ease-editorial) forwards;
+}
+
+.animate-modal-slide {
+  animation: modalSlideUp 260ms var(--ease-editorial) forwards;
+}
