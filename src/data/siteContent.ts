@@ -79,16 +79,18 @@ export const SITE_CONFIG = {
   serviceArea: 'Guaratinguetá, Lorena e região',
   remoteAvailability: 'Atendimento remoto disponível para todo o Brasil',
 
-  /** Contatos reais — deixados vazios intencionalmente até você inserir seus dados. */
+  /** Contatos reais */
   contact: {
     /** Exemplo de formato: "5512999999999" (código do país + DDD + número, sem espaços ou símbolos) */
-    whatsappNumber: '',
+    whatsappNumber: '5512997559315',
+    /** Número formatado para exibição */
+    whatsappDisplay: '(12) 99755-9315',
     /** Texto exibido enquanto o número de WhatsApp ainda não foi preenchido */
     whatsappPlaceholderLabel: 'Número em configuração',
     whatsappDefaultMessage:
       'Olá! Conheci seu portfólio e gostaria de conversar sobre o desenvolvimento de um site para o meu negócio.',
     /** Exemplo: "contato@seudominio.com.br" */
-    email: '',
+    email: 'gabrielaluciano1502@gmail.com',
     /** Texto exibido enquanto o e-mail ainda não foi preenchido */
     emailPlaceholderLabel: 'E-mail em configuração',
   },

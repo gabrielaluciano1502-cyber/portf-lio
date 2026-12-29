@@ -51,7 +51,7 @@ export function Footer() {
                     rel="noopener noreferrer"
                     className="transition-colors hover:text-canvas"
                   >
-                    WhatsApp disponível
+                    WhatsApp: {SITE_CONFIG.contact.whatsappDisplay}
                   </a>
                 ) : (
                   <span className="text-canvas/65">

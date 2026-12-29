@@ -143,6 +143,25 @@ export function ContactSection({ prefilledSubject, onClearPrefill }: ContactSect
 
             {/* Informações de atendimento e e-mail */}
             <dl className="mt-10 divide-y divide-canvas/15 border-t border-canvas/15">
+              {whatsappUrl && (
+                <div className="flex items-start gap-3.5 py-4">
+                  <MessageCircle className="mt-0.5 h-4 w-4 shrink-0 text-canvas/65" strokeWidth={1.6} />
+                  <div>
+                    <dt className="text-xs text-canvas/60">WhatsApp</dt>
+                    <dd className="mt-0.5 text-sm text-canvas">
+                      <a
+                        href={whatsappUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="underline decoration-canvas/35 underline-offset-4 transition-colors hover:decoration-canvas"
+                      >
+                        {SITE_CONFIG.contact.whatsappDisplay}
+                      </a>
+                    </dd>
+                  </div>
+                </div>
+              )}
+
               <div className="flex items-start gap-3.5 py-4">
                 <Mail className="mt-0.5 h-4 w-4 shrink-0 text-canvas/65" strokeWidth={1.6} />
                 <div>
