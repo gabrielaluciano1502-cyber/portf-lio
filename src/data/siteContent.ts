@@ -155,7 +155,7 @@ export const SITE_CONFIG = {
       previewImageUrl: '/src/assets/images/project_brasa_burger_1798482365128.jpg',
       previewImageAlt:
         'Prévia visual do projeto demonstrativo Brasa Burger: hambúrguer artesanal servido em prato escuro de cerâmica sobre mesa de madeira.',
-      liveUrl: 'https://ai.studio/apps/9187daea-7411-4fa6-a243-85f71df2bf15',
+      liveUrl: 'https://brasa-burger-5ug9.netlify.app',
       isDemo: true,
       plannedSections: [
         'Apresentação de produtos e categorias',
@@ -182,7 +182,7 @@ export const SITE_CONFIG = {
       previewImageUrl: '/src/assets/images/project_acaie_1798482365329.jpg',
       previewImageAlt:
         'Prévia visual do projeto demonstrativo Açaíê: tigela de açaí artesanal com morangos, banana, granola e lascas de coco sobre pedra clara.',
-      liveUrl: 'https://ai.studio/apps/853434cc-6a5d-44de-8c52-59016f4462ce',
+      liveUrl: 'https://a-a-ncyo.netlify.app',
       isDemo: true,
       plannedSections: [
         'Opções de tamanhos e cremes',
@@ -209,7 +209,7 @@ export const SITE_CONFIG = {
       previewImageUrl: '/src/assets/images/project_dom_barbearia_1798482366984.jpg',
       previewImageAlt:
         'Prévia visual do projeto demonstrativo Dom Barbearia: interior contemporâneo de barbearia com cadeira de couro escura, espelho amplo e luz natural.',
-      liveUrl: 'https://ai.studio/apps/d8729c33-1d81-40dd-af4c-69ba7012cf84',
+      liveUrl: 'https://dom-barbearia-v907.netlify.app',
       isDemo: true,
       plannedSections: [
         'Apresentação do estabelecimento e equipe',
